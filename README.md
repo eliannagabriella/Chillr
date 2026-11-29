@@ -1,7 +1,7 @@
 # Chillr
 A mini cooler fan that you put on top your work desk, cool enough to chill up your body during summer!
 ![IRL build](assets/irlassembly_on.jpeg)
-[Check out the demo vid!]()
+[Check out the demo vid!](https://youtu.be/vlBljjKqb_Y?si=Y1zP0Ot_xMXt4krr)
 
 ## Background
 Knowing the fact that my room is not a suitable candidate to install an AC, due to it often leaks from heavy rain and I'm going to move out next year for uni so nobody will use this room again after I'm gone. There was a time in summer when my room temperature reached 34 degree, let alone my laptop also emits heat that makes my room HOTTER. As a person who can't survive in 30+ celcius degree, I decided to buy a fan with cooler that is SAID can cool my room. However, it's not that easy to maintain the temperature on my room since I need to constantly changed the ice pack everytime it melts while the cooling effect that is has couldn't make me feel more comfortable. Those reason has led me to think creatively by making a small desk cooler with peltier named Chillr! Although the capability is limited compared to conventional AC, but its enough to cool the area around my desk in my room.
