@@ -30,12 +30,11 @@ You need:
 1. All the components in [BOM](BOM.csv)
 2. Soldering iron
 3. Solder
-4. 50 cm 18 AWG cable
-5. Sciscor
-6. Insulation tape
-7. 600 gram PLA filament (if you gonna print it yourself)
-8. Screwdriver
-9. Super glue
+4. Sciscor
+5. Insulation tape
+6. 550 gram ish PLA filament (if you gonna print it yourself)
+7. Screwdriver
+8. Super glue
 
 ## Steps
 1. Print all the 3d parts. Make sure that your printer is accurate because I set no tolerance for the clipping mechanism so it won't loose. I recommend to look for 3d print service that use bambulab H2S, it has insane accuracy.
