@@ -1,6 +1,6 @@
 # Chillr
 A mini cooler fan that you put on top your work desk, cool enough to chill up your body during summer!
-![IRL build](assets/irlassembly_on.png)
+![IRL build](assets/irlassembly_on.jpeg)
 [Check out the demo vid!]()
 
 ## Background
