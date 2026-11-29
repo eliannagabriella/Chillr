@@ -42,8 +42,8 @@ You need:
 2. Attach the peltier with heatsink on both side, cold heatsink tunnel on the written TEC12705 side and the back attach with hot heatsink. Make sure you spread the thermal paste before attaching it and then glue it with super glue.
 3. Screw tight the fans using the screwdriver. Use M3 18 mm screw for 2 fans in the [box2](CAD/step/box2.step) part and 1 fan that is not screwed with heatsink (right side) in the [boxtop1](CAD/step/boxtop1.step) part. Use M3 25 mm screw to screw the fan with heatsink, put the heatsink below the [boxtop1](CAD/step/boxtop1.step), so the [boxtop1](CAD/step/boxtop1.step) stays in the middle of the fan and the heatsink. Leave it approximately 1 cm from the heatsink. It's best if you can put a screw rubber hole so the cold won't transfer to the 3d prints.
 [Step 2 explanation](assets/screwingheatsink.jpeg)
-4. Glue the foil insulation on the 3 sides of the cold heatsink, only those which is not attached with the peltier.
-5. Cut the foam insulation with 3 mm width 4 mm length 5 cm heigth 2 pieces and 3 mm width 4 mm height 4.6 cm heigth 1 piece. Attach it to the peltier space on the main [box](CAD/step/box.step). Don't let the peltier touch the 3d prints.
+4. Glue the foil isolator on the 3 sides of the cold heatsink, only those which is not attached with the peltier.
+5. Cut the foam isolator with 3 mm width 4 mm length 5 cm heigth 2 pieces and 3 mm width 4 mm height 4.6 cm heigth 1 piece. Attach it to the peltier space on the main [box](CAD/step/box.step). Don't let the peltier touch the 3d prints.
 6. Attach the DC jack socket into the 8.2 mm hole and attach the KCD3 switch on [box2](CAD/step/box2.step).
 7. Do the wirings according to this [schematics](Schematics/CoolerSCH.png). For the XL4005 I stick it to the wall and I also tape the wires to the walls, but its optional only for the sake of looking neater. 
 8. Before you turn on the device, check again all the wirings. 
