@@ -50,7 +50,7 @@ You need:
 9. You're done with everything!!
 
 **Note:**
-1. I suggest you to check with multimeter everytime you finish soldering wires, just making sure that you solder it correctly to minimalize errors in the future. 
+1. I suggest you to check the system with multimeter everytime you finish soldering wires, just making sure that you solder it correctly to minimalize errors in the future. 
 2. Don't forget to set the voltage to 12V on both 2 buck converters before you solder it to the components. Set the XL4016E1 to 11.5V so the converter won't work so hard hihi.
 3. Use 18 AWG cables for power supply DC jack to the switch and switch to converters. 
 
