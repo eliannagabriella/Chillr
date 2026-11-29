@@ -56,16 +56,16 @@ You need:
 
 ## Project Design Showcase
 
-# IRL Build
+### IRL Build
 ![irl assembly](assets/irlassembly.jpeg)
 ![irl assembly](assets/irlassembly_on.jpeg)
 ![power system](assets/powersystem.jpeg)
 
-# Schematic
+### Schematic
 ![schematic](Schematic/CoolerSchematic.png)
 Files on [Schematic](Schematic/CoolerSchematic.png)
 
-# 3D Models
+### 3D Models
 ![3d](assets/3d_assembly1.png)
 ![3d](assets/3d_assembly2.png)
 Files on [CAD](CAD)
