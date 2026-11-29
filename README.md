@@ -44,7 +44,7 @@ You need:
 4. Glue the foil isolator on the 3 sides of the cold heatsink, only those which is not attached with the peltier.
 5. Cut the foam isolator with 3 mm width 4 mm length 5 cm height 2 pieces and 3 mm width 4 mm height 4.6 cm heigth 1 piece. Attach it to the peltier space on the main [box](CAD/step/box.step). Don't let the peltier touch the 3d prints.
 6. Attach the DC jack socket into the 8.2 mm hole and attach the KCD3 switch on [box2](CAD/step/box2.step).
-7. Do the wirings according to this [schematics](Schematics/CoolerSCH.png). For the XL4005 I stick it to the wall and I also tape the wires to the walls, but its optional only for the sake of looking neater. 
+7. Do the wirings according to this [schematics](Schematic/CoolerSchematic.png). For the XL4005 I stick it to the wall and I also tape the wires to the walls, but its optional only for the sake of looking neater. 
 8. Before you turn on the device, check again all the wirings. 
 9. You're done with everything!!
 
